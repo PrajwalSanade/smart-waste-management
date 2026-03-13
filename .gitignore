@@ -1,0 +1,44 @@
+# --------------------
+# Python
+# --------------------
+venv/
+Backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --------------------
+# Node / Frontend
+# --------------------
+node_modules/
+Frontend/node_modules/
+
+# --------------------
+# Environment files
+# --------------------
+.env
+*.env
+
+# --------------------
+# Uploads / Generated files
+# --------------------
+Backend/uploads/
+uploads/
+
+# --------------------
+# Build files
+# --------------------
+dist/
+build/
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Logs
+# --------------------
+*.log
